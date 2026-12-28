@@ -1,0 +1,4 @@
+run_id,input_records,matching_time_seconds,candidate_records,candidate_groups,ram_gb,software_version
+1,10000000,148,1564581,771742,32,12.0.1.5
+2,10000000,148,1564581,771742,32,12.0.1.5
+3,10000000,146,1564581,771742,32,12.0.1.5
