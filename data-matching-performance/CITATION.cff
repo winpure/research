@@ -1,12 +1,13 @@
 cff-version: 1.2.0
-message: "If you reference this benchmark in your research or technical publications, please cite it using the following metadata."
-title: "The 10 Million Record Data Matching Challenge"
+message: "If you reference this benchmark, please cite the research report using the preferred citation below."
+title: "The 10 Million Record Data Matching Challenge: A Large-Scale Performance Benchmark on Desktop Hardware"
 authors:
   - name: "WinPure"
-type: dataset
 date-released: 2026-12-28
+version: "1.0"
 url: "https://winpure.com/data-matching-performance-benchmark/"
-repository-code: "https://github.com/winpure/research"
+repository: "https://github.com/winpure/research/tree/main/data-matching-performance"
+license: CC-BY-4.0
 abstract: >
   A vendor-conducted performance benchmark evaluating
   large-scale data matching on conventional desktop
@@ -25,7 +26,22 @@ keywords:
   - record linkage
   - data deduplication
   - fuzzy matching
-  - performance benchmark
-  - reproducible research
+  - performance benchmarking
+  - data scalability
   - on-premises data processing
+  - synthetic data
   - WinPure
+preferred-citation:
+  type: report
+  title: "The 10 Million Record Data Matching Challenge: A Large-Scale Performance Benchmark on Desktop Hardware"
+  authors:
+    - name: "WinPure"
+  year: 2026
+  month: 12
+  institution:
+    name: "WinPure"
+  publisher:
+    name: "Zenodo"
+  version: "1.0"
+  doi: "10.5281/zenodo.25731011"
+  url: "https://doi.org/10.5281/zenodo.25731011"
