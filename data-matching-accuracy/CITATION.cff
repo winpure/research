@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite this research when using its results."
+title: "Improving Company Record Matching Accuracy Through Progressive Rule Optimisation: A 100,000-Record Benchmark"
+authors:
+  - name: WinPure
+version: "1.0"
+date-released: 2026-12-29
+url: "https://winpure.com/data-matching-accuracy-benchmark/"
+repository-code: "https://github.com/winpure/research"
+preferred-citation:
+  type: report
+  title: "Improving Company Record Matching Accuracy Through Progressive Rule Optimisation: A 100,000-Record Benchmark"
+  authors:
+    - name: WinPure
+  year: 2026
+  institution:
+    name: WinPure
+  url: "https://winpure.com/data-matching-accuracy-benchmark/"

@@ -1,0 +1,28 @@
+{
+  "source": "BasicCompanyDataAsOneFile-2026-12-17.csv",
+  "source_sha256": "d865263254e7e6928db472466bfc36879b24c8d4343e2c1f1ed4dba2021fdf96",
+  "source_records": 5691974,
+  "originals": 56920,
+  "additional": 43080,
+  "total": 100000,
+  "seed": 20261217,
+  "variation_counts": {
+    "multiple": 6462,
+    "suffix": 6462,
+    "punctuation": 4308,
+    "postcode": 4308,
+    "exact": 4308,
+    "spelling": 6462,
+    "address": 6462,
+    "missing": 4308
+  },
+  "unchanged": {
+    "exact": 4308,
+    "address": 3679,
+    "suffix": 328,
+    "missing": 60,
+    "multiple": 16,
+    "postcode": 71,
+    "punctuation": 3
+  }
+}

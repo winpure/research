@@ -1,0 +1,10 @@
+Experiment,TP,FP,FN,Precision,Recall,F1
+Experiment-01-Baseline,7838,30,35242,99.62,18.19,30.77
+Experiment-02-Empty-Values,25164,1535,17916,94.25,58.41,72.12
+Experiment-03-Postcode-Standardisation,30195,1611,12885,94.93,70.09,80.64
+Experiment-04-Knowledge-Base,30621,1058,12459,96.66,71.08,81.92
+Experiment-05-Higher-Name-Similarity,27228,191,15852,99.30,63.20,77.24
+Experiment-06-Multi-Rule,31515,191,11565,99.40,73.15,84.28
+Experiment-07-Spelling-Recovery,36157,248,6923,99.32,83.93,90.98
+Experiment-08-Company-Name-Standardisation,38490,148,4590,99.62,89.35,94.20
+Experiment-09-Missing-Postcodes,39416,148,3664,99.63,91.49,95.39
