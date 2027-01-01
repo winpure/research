@@ -28,6 +28,7 @@ WinPure publishes original technical experiments through its official Research C
 |---|---:|---|---|---|
 | Data Matching Performance Benchmark | 10,000,000 records | Performance and scalability | [Materials](data-matching-performance/) | [DOI](https://doi.org/10.5281/zenodo.25731011) |
 | Data Matching Accuracy Benchmark | 100,000 records | Precision, recall and F1 | [Materials](data-matching-accuracy/) | [DOI](https://doi.org/10.5281/zenodo.25756346) |
+| Excel Power Query vs WinPure AdaptiveMatch™ | 20,000 records | Comparative fuzzy matching accuracy | [Materials](excel-power-query-vs-adaptivematch/) | No DOI assigned |
 
 ### 1. The 10 Million Record Data Matching Challenge
 
@@ -110,6 +111,43 @@ The supporting evaluation script enables independent recalculation of the report
 **Version:** 1.0  
 **DOI:** https://doi.org/10.5281/zenodo.25756346
 
+### 3. Excel Power Query vs WinPure AdaptiveMatch™
+
+**A 20,000-Record Fuzzy Matching Accuracy Benchmark**
+
+A vendor-conducted comparison of an optimised four-rule Excel Power Query workflow and a six-rule WinPure AdaptiveMatch configuration across two synthetic customer record linkage datasets, each containing 5,000 master and 5,000 incoming records.
+
+#### Key findings
+
+| Metric | Excel Power Query | WinPure AdaptiveMatch™ |
+|---|---:|---:|
+| Correct links | 6,052 | 7,332 |
+| Incorrect links | 353 | 45 |
+| Missed expected links | 1,948 | 668 |
+| Precision | 94.49% | 99.39% |
+| Recall | 75.65% | 91.65% |
+| F1 score | 84.03% | 95.36% |
+| Combined-error recall | 20.38% | 99.38% |
+| Ambiguous incoming records | 12 | 45 |
+
+Under the tested conditions, AdaptiveMatch recovered 21.15% more correct links and produced 87.25% fewer incorrect links. The results are pooled across both datasets.
+
+The study uses synthetic data, unequal configuration optimisation effort and non-equivalent matching methods. The second dataset uses a related generation methodology. Independent real-world validation and independent reproduction have not been established. Processing speed, memory consumption, cost and usability were not evaluated.
+
+**Research resources**
+
+- [Original research article](https://winpure.com/excel-power-query-vs-adaptivematch/)
+- [GitHub research materials](excel-power-query-vs-adaptivematch/)
+- [Experimental methodology](excel-power-query-vs-adaptivematch/methodology.md)
+- [Benchmark results](excel-power-query-vs-adaptivematch/results.csv)
+- [Reproduction guidance](excel-power-query-vs-adaptivematch/reproduction.md)
+- [Downloadable evidence package](https://winpure.com/wp-content/uploads/2026/12/WinPure_Excel_Benchmark_Evidence_v1.zip)
+- [Citation metadata](excel-power-query-vs-adaptivematch/CITATION.cff)
+
+**Publication:** 1 January 2027  
+**Version:** 1.0.0  
+**DOI:** Not assigned
+
 ### Additional Research
 
 Other published research available through the WinPure Research Centre covers:
@@ -187,6 +225,7 @@ Publication on GitHub or Zenodo does not imply independent validation, academic 
 |---|---|---|
 | [data-matching-performance/](data-matching-performance/) | Large-scale performance benchmark | Published |
 | [data-matching-accuracy/](data-matching-accuracy/) | Pairwise matching accuracy benchmark | Published |
+| [excel-power-query-vs-adaptivematch/](excel-power-query-vs-adaptivematch/) | Comparative synthetic fuzzy matching accuracy benchmark | Published |
 
 ### Planned research packages
 
@@ -255,6 +294,12 @@ WinPure. (2026). Improving Company Record Matching Accuracy Through Progressive 
 
 [Machine-readable citation metadata](data-matching-accuracy/CITATION.cff)
 
+### Excel Power Query vs AdaptiveMatch benchmark citation
+
+WinPure Research. (2027). Excel Power Query vs WinPure AdaptiveMatch: A 20,000-Record Fuzzy Matching Accuracy Benchmark (Version 1.0.0). https://winpure.com/excel-power-query-vs-adaptivematch/
+
+[Machine-readable citation metadata](excel-power-query-vs-adaptivematch/CITATION.cff)
+
 ### General research reference
 
 > WinPure Research. Research into data quality, data matching, entity resolution and identity intelligence. https://winpure.com/research/
@@ -282,4 +327,4 @@ For commercial or research partnership enquiries, please contact WinPure through
 
 Advancing practical, transparent and reproducible research in data quality, data matching, entity resolution and identity intelligence.
 
-Copyright © 2026 WinPure. All rights reserved unless otherwise specified.
+Copyright © 2027 WinPure. All rights reserved unless otherwise specified.
