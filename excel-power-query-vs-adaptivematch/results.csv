@@ -1,0 +1,13 @@
+metric,excel_power_query,winpure_adaptivematch,unit
+input_records,20000,20000,records
+expected_links,8000,8000,links
+true_positives,6052,7332,links
+false_positives,353,45,links
+false_negatives,1948,668,links
+precision,94.49,99.39,percent
+recall,75.65,91.65,percent
+f1_score,84.03,95.36,percent
+combined_error_expected_links,1600,1600,links
+combined_error_correct_links,326,1590,links
+combined_error_recall,20.38,99.38,percent
+ambiguous_records,12,45,records
