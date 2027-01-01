@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you reference this research, please cite the published benchmark."
+title: "Excel Power Query vs WinPure AdaptiveMatch: A 20,000-Record Fuzzy Matching Accuracy Benchmark"
+type: dataset
+authors:
+  - name: "WinPure Research"
+version: "1.0.0"
+date-released: "2027-01-01"
+url: "https://winpure.com/excel-power-query-vs-adaptivematch/"
+repository-code: "https://github.com/winpure/research/tree/main/excel-power-query-vs-adaptivematch"
+abstract: >-
+  A vendor-conducted synthetic record linkage benchmark comparing
+  Microsoft Excel Power Query and WinPure AdaptiveMatch across
+  20,000 input records. The tested configurations achieved F1
+  scores of 84.03% and 95.36%, respectively. The study documents
+  matching configurations, evaluation methodology, supporting
+  evidence and experimental limitations. Independent real-world
+  validation has not been established.
+keywords:
+  - fuzzy matching
+  - data matching
+  - Excel Power Query
+  - AdaptiveMatch
+  - record linkage
+  - entity resolution
+  - data quality
+  - synthetic data
+  - benchmark
+  - WinPure
